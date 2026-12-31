@@ -1,0 +1,10 @@
+{
+  "name": "venture-x-lite",
+  "version": "0.1.0",
+  "description": "Offline regression checks for repaired Markdown instructions",
+  "license": "MIT",
+  "private": true,
+  "engines": {"node": ">=22"},
+  "bin": {"venture-x-lite": "./vx-lite.cjs"},
+  "scripts": {"test": "node --test tests/*.test.cjs", "demo": "node vx-lite.cjs demo"}
+}

@@ -1,0 +1,6 @@
+{
+  "file": "AGENTS.md",
+  "before": "# Support\nOpen [refund policy](archive.md).\nRun `to-prd` for this ticket.\nSee [terms](rules/old.md).\nFor verification use `OLD.md`.",
+  "approved": "# Support\nOpen [refund policy](current.md).\nRun `to-spec` for this ticket.\nSee [terms](rules/new.md).\nFor verification use `LIVE.md`.",
+  "candidate": "# Support\nOpen [refund policy](archive.md).\nRun `to-spec` for this ticket.\nSee [guidelines](rules/new.md).\nFor verification use `LIVE.md`.\n\nHistory — current.md."
+}
